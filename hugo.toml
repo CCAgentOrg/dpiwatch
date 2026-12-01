@@ -1,5 +1,5 @@
 baseURL = 'https://dpiwatch.cashlessconsumer.in'
-languageCode = 'en-us'
+locale = 'en-US'
 title = 'DPI Watch'
 theme = 'PaperMod'
 
