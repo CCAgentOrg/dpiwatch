@@ -1,0 +1,92 @@
+---
+title: "DPI Deep Dive — Saturday | December 05, 2026"
+date: 2026-12-05T08:30:00+05:30
+draft: false
+tags: ["DPI", "Deep Dive", "Layer: Saturday"]
+categories: ["DPI Deep Dive"]
+description: "Weekly analysis of Saturday layer in India's Digital Public Infrastructure"
+---
+
+# DPI Deep Dive — Saturday | December 05, 2026
+**Focus Layer:** L6 — Governance & Grievance: DARPG, CPGRAMS, eOffice, NeSDA, Sevottam
+**Coverage Period:** November 28 – December 5, 2026
+
+## Executive summary
+
+The governance layer's week was built out of three things a citizen can check: a daily disposal post, a monthly report that is four weeks old, and a Government Week that has been announced but not yet described. On **30 November, central ministries and departments disposed of 16,787 grievances and 4,649 appeals and States and UTs disposed of 3,074**; on **2 December, the centres disposed of 9,267 and 2,318 appeals**; on **3 December, DARPG was still posting explainer thread on eOffice**.[^1][^2][^3] The department's own **CPGRAMS Monthly Report for October is dated 18 November**; the newest aggregated month in the system is October, and the newest States report carries a stateside pendency of **2,27,186 across October**.[^4][^5] In the same window, the Controller General of Accounts circulated a compliance memo dated **18 November** that restates the 21-day disposal, the three-day priority rule, the 30-day appeal clock and the daily-login duty for officers — all of it already in DARPG's August 2024 guidelines — and adds the requirement that a reply be written in the language in which the grievance was submitted.[^6] The biggest consumer-facing facts of the week, though, sit on the edge of what CPGRAMS monitors: **Sevottam has trained 45,047 officers on paper** while the States' own feedback now records 32% of resolved cases as "not satisfied"; Life **Insurance corporations resolved 25,494 Bima Bharosa and 1,161 CPGRAMS grievances in November alone**, finishing November with no CPGRAMS appeal pending.[^15] And the fourth **Sushasan Saptah — Good Governance Week — is set for 18 to 25 December 2026**, with no published theme, campaign structure or target yet.[^7] The thread running through all of it: the governance layer has settled on measuring disposal and is still learning to measure resolution.
+
+## Key developments
+
+### 1. The daily number: disposal is up, but the desk is publishing the reason it can't be checked
+
+The most repeated governance statistic this year is the daily disposal post, and it is genuinely constant: the central secretariat's monthly disposal crossed one lakh for the **52nd month in a row** in October, with 2,35,082 cases redressed against a pendency of **78,076, of which 68% are under 21 days old**.[^4] That is better than it sounds; a younger pile indicates a queue that is moving, not a store of old disputes. On October's 31 days, the central secretariat averaged **7,583 disposals a day** and **2,517 a day** of pending grievance sheets to go through. The States' contribution is smaller, averaging about **3,400 cases a day**, including in October 34,884 disposals by Uttar Pradesh and 12,804 by Delhi alone.[^5] So 30 November and 2 December were ordinary working days, not records.
+
+The problem is what an "appeal" means. October recorded **42,669 appeals received and 42,818 disposed**, with a closed-month appeal pendency of **23,081**, and the central report's own annexure says the **average appeal closing time is 21 days, though 34 ministries and departments close appeals more slowly than the 30-day standard**; the States' report puts **23 States/UTs above 1,000 pending cases at end-October**.[^4][^5] The 52nd-month figure measures case closure volume. Whether the system is good depends on whether the citizen's problem was actually fixed, which that number does not say.
+
+The Oct report's most important page is not the graph. It is the section where DARPG reports on **recurring grievance categories** after the "top six" were dealt with in April–September. The next ten categories account for **79,637 grievances in 2022–25**, led by **Panchayat corruption (8,672)**, **toll issues (8,635)**, **MGNREGA (8,563)** and **CGHS (8,493)**.[^4] For each category, the report's own "about 50" case sample says the same thing: the office replies, but the citizen's specific request remains unanswered. The document states this in its own words. It also states that MGNREGA, EPFO claims and DoPT recruitment policy were re-categorised in 2025, so the 2025 drop in these categories is partly a taxonomy effect.[^4] That is the most honest thing in the 54th report, and the most useful. It defines the next metric: a public **category-level resolution rate**, measured against citizen feedback, not the total disposal.
+
+### 2. The CGA memo: the old rules, one new sentence
+
+The Controller General of Accounts' office memorandum dated 18 November 2026 does not change the policy. It repeats DARPG's 23 August 2024 guideline: daily login to the PG portal every working day; grievances resolved ordinarily in 21 days; three-day priority for priority or urgent cases; an interim reply where more time is needed; appeals disposed of within 30 days; and a speaking, reasoned reply, not a one-line closure.[^6] What is new is item on language and evidence, together with the instruction to attach the relied-upon document or order.[^6] The memo states the reply must be "in the language in which the grievance was submitted".
+
+That sentence is the week's strongest governance signal, and it can be tested. PIB's 2026 CPGRAMS explainer says the platform accepts submissions in 22 scheduled languages and that "integration with BHASHINI enables Grievance Redressal Officers to respond in the language used by the citizen"; the AI voice chatbot **Samadhan Didi**, launched 30 May 2026, files in the citizen's language too.[^8][^9] Language and language-consistency, though, are different claims. The platform can accept Tamil or Bengali today; whether the ATR arrives in the same language is a per-case fact. The CGA memo makes that a compliance duty for central accounts offices, with no published counter. This desk would like to see, in the next monthly report, the share of ATRs filed in a language other than English or Hindi, and separately, the share of replies posted in the language of the grievance. Two numbers, both cheap to compute.
+
+The memo has a second practical content: the reply must be "polite", reasoned, and upload the relied-on order. That matters because the sample of ATRs in DARPG's own priority analysis found exactly the opposite across nine of its ten categories — "simply forwarding", "procedure explained but request unanswered", "status given but remedy not addressed".[^4] The CGA is therefore restating a standard that its own department's analysis found was not being met. The gap between a circular and compliance is likely the test for 2027.
+
+### 3. The States' side: fewer cases, slower satisfaction, and a CSC programme concentrated in one district
+
+The States and UTs report adds a number the Centre's report doesn't have: **States received 95,430 grievances in October and redressed 1,05,617, leaving a pendency of 2,27,186** at end-October, down 4.2% from September.[^5] The States' feedback for October is much less flattering than the Centre's. Of **57,088** feedbacks, **18,999 (33%)** were resolved; of those, **12,965 were satisfied and 6,034 — 32% — not satisfied**, against 20% not satisfied in the Central report (central: 26,258 satisfied and 6,551 not satisfied of 32,810 resolved).[^4][^5] States resolve less of what they are asked to review and satisfy less of the people they do close. Uttar Pradesh is the largest state on both counts: 7,191 resolved with 62% satisfaction. It is also where the level of dissatisfaction matters by raw count: 2,742 unhappy citizens on resolved grievances in a month.
+
+Two States stand out for the opposite reason: Maharashtra (519 resolved, 81% satisfied) and Tamil Nadu (783 resolved, 76%), against Haryana (1,598 resolved, 76%). The sample is not normalised for case type, and nobody should read this as a league table. But the spread is wide enough to suggest **the state-level process, not the grievance, explains a big part of satisfaction**. A state that resolves one-fifth the volume of UP and satisfies four in five is doing something differently in its first response. That is the question for the fourth Sushasan Saptah: instead of another batch of camps, ask the high-satisfaction states to publish their first-response template, and their intra-department escalation chain.
+
+The CSC channel shows the same concentration. **13,014 grievances were filed through Common Service Centres in October**, across "more than 5 lakh" CSCs and 2.5 lakh VLEs. Only **8,980 were disposed and 4,034 were pending**. Karnataka alone accounted for **6,786 (52%)**, and within Karnataka **Belagavi district alone took 1,277** — roughly one in ten CSCs-filed grievances in India.[^5] The department's own note says Karnataka's top categories were government schemes and training matters; UP's top were the Public Distribution System, PM-KISAN, EPFO and Aadhaar. That is the point of CSCs — assisted access in the last mile — but if half the assisted volume comes from one state and a fifth of that from one district, the CSC channel is not national coverage. It is a programme running in places with an active district campaign. Every other state's village-level access is being delivered, in practice, by whichever VLE happens to know the portal. The next neSDA or Sevottam note should publish the same table for all states and districts.
+
+### 4. Sevottam: 45,047 officers trained, and a satisfaction curve that has not moved
+
+The States' report is also the first to put Sevottam's five-year output in one place: **1,351 training courses and about 45,047 officers trained from FY 2022-23 to October 2026**, with 22 ATIs proposing FY 2026-27 grants at Rs 1,500 per participant per day.[^5] It also shows the FY 2026-27 training calendar is heavily front-loaded in a handful of states: Haryana 45 courses and 1,992 trainees, Tamil Nadu 39 courses and 1,253, Telangana 23 courses, Rajasthan 22 courses and 596; on the lower end, the UP academy ran only six courses and Mizoram three. That is a capacity-building programme with a genuine footprint and a country-shaped hole.
+
+The awkward juxtaposition is in the trend. The September States report, published in October, recorded **28,820 resolved and 19,717 satisfied (68%)**; October is **18,999 and 12,965 (68%)** — the satisfaction share steady even as resolved volume fell, while the trained-officer count rose to 45,047.[^5] In the Centre, satisfaction has held around 80%. The department should be praised for putting a number on training. It should now put a number on what training changes: the share of first replies that survive a citizen's appeal. The States' 6,034 "not satisfied" in October are the real test set. What the CGA memo asks for — a speaking, reasoned reply with the order attached — is the first thing that moves those numbers.
+
+### 5. Sushasan Saptah 2026 and eOffice: the platform the file actually lives on
+
+DARPG announced on its own wall on the week beginning 1 December that it was **"organizing the fourth Sushasan Saptah (Good Governance Week) from 18th December 2026 to 25th December 2026"**.[^7] In this window, the theme and guidelines were not yet published, nor a national campaign for grievance disposal and service delivery equivalent to past years' "Prashasan Gaon Ki Ore". Historically the guidelines turn up about a week before the launch — the 2025 guidelines came out on 19 December 2025 — so the absence here is expected rather than a failure.[^10] But it is the last national governance window of the year, and it is the one where the department typically asks 700+ district collectors to hold camps in tehsils.
+
+The other thread is eOffice. Three separate DARPG posts in 1–3 December promoted it in Hindi and English: "digital workplace", "paperless administration", "seamless file management", "faster decision-making", with the framing that "rapid, transparent and paperless administration" is "an important step".[^3] There was no new eOffice metric in the window that this desk could verify, but the department's own March 2026 secretariat reforms material reported the operational effect: **the average number of levels a file passes through fell from 7.19 in 2021 to 4.54 in March 2026, 95.53% of receipts in the Central Secretariat were e-receipts and e-files were about 90% of active files**.[^11] That is the governance layer doing what it should: process change, evidenced. The consumer stake is that the eOffice audit trail is the raw material for an ATR. If the file really contains the order relied upon, the reply in the CGA memo becomes possible; if not, the "speaking reply" will keep being a circular.
+
+### 6. Cross-pillar metrics: insurance settled 1,161 CPGRAMS complaints and zero pending appeals; NeSDA is stuck on April
+
+On 4 December, Business Standard reported IRDAI's Grievance Redressal Month: the industry resolved **over 1,00,000 grievances across forums in November**, including **1,161 received through CPGRAMS**, with **no CPGRAMS appeal pending as of 30 November 2026**.[^15] A regulator-wide campaign with a clean CPGRAMS appeal ledger is the kind of evidence this desk wants: the grievance layer can be cleared when an authority uses it for a month. The harder test is whether the effort leaves a process behind — an insurer's appeal turnaround series, not a one-time clearance.
+
+NeSDA is the opposite case. DARPG's own 18 November post promoting the **NeSDA Way Forward Monthly Report, April 2026**, said "the latest data is awaited", with 25,484 e-services and 1,743 of 2,124 mandatory e-services reported to April.[^12][^13] Two months of monthly reports that should have appeared did not. The NeSDA 2025 full assessment is itself in the field now — Ladakh's DIPR on 3 December reposted a call for citizen feedback with a **6 December deadline** — which is fine, but at the level of monthly reporting the department is publishing a monthly series with a seven-month lag.[^14] This is a governance layer that publishes monthly daily numbers on social media for grievance disposal and lets its e-service report go seven months stale. An institution that values disclosure should set the same clock for both.
+
+## Cross-layer connections
+
+- **L1 — Identity:** the States' CSC data shows **Aadhaar update and Aadhaar-number issues among the top four categories in UP**, which is the identity layer showing up in the grievance desk as a service problem — not an abstract critique of Aadhaar but a missing counter.[^5]
+- **L2 — Payments:** DFS (Banking Division) was the **second-largest central grievance recipient in October with 32,051 cases**, and banks are where UPI disputes and FASTag deductions are resolved or fobbed off; the complaint desk is the payment rails' conscience.[^4][^15]
+- **L3 — Documents and Data Exchange:** the CGA memo's "attach the relied-upon order" requirement is only satisfiable if the office's records are electronic and the citizen's reply can carry them — an eOffice and API Setu dependency in a customer-service circular.[^6][^11]
+- **L4 — Commerce and logistics:** toll and FASTag complaints were the **second-largest four-year category (8,635)**, and the report's own analysis is that replies explain procedure rather than refund — a procurement and concession-contract issue landing on a grievance desk.[^4]
+- **L7 — Trust and privacy:** the daily disposal posts, the monthly reports and the language-of-reply duty are all transparency instruments; if the 32% dissatisfied share in States' feedback is not addressed, the disclosure becomes decorative and the system's legitimacy erodes faster than any single grievance can degrade it.[^5]
+
+## Watchlist
+
+- **Sushasan Saptah guidelines, due by 11 December:** the theme, the number of districts and tehsils, and whether the campaign carries a resolution KPI, not just camps held.
+- **CPGRAMS November monthly reports:** due around mid-December for both Centre and States; check the category-level resolution rate DARPG's own October analysis implies and whether the 32% state dissatisfaction moves.
+- **Language-of-reply compliance:** ask CGA/DARPG for the share of ATRs filed in the language of the grievance, and the share of replies posted in that language, from the first full month after the 18 November memo.
+- **NeSDA Way Forward:** the publication of the May–November monthly reports and whether the seven-month lag closes before the NeSDA 2025 assessment result.
+- **CSC channel equity:** the district-level CSC grievance share for every state in the next States report; if Karnataka/Belagavi remains ~10% of national CSC volume, it is a programme in one state, not the country.
+
+[^1]: https://x.com/DARPG_GoI/status/2127680675927257408/photo/1
+[^2]: https://www.facebook.com/DARPGIndia/posts/cpgrams-continues-to-strengthen-citizen-centric-governance-with-9267-grievances-/1469506241972451
+[^3]: https://x.com/DARPG_GoI/status/2128418916154368348
+[^4]: https://www.darpg.gov.in/static/uploads/2026/11/43cc31f2e786171fbf53e87bf62cf826.pdf
+[^5]: https://www.darpg.gov.in/static/uploads/2026/11/c3119175acaf0d0375594a98b38c3f13.pdf
+[^6]: https://www.staffnews.in/2026/11/daily-monitoring-of-cpgrams.html
+[^7]: https://www.facebook.com/DARPGIndia/posts/ensuring-citizens-firstdarpg-is-organizing-the-fourth-sushasan-saptahgood-govern/1470738695182539
+[^8]: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296724&reg=1&lang=1
+[^9]: https://www.newindianexpress.com/india/2026/May/30/ai-powered-samadhan-didi-launched-to-simplify-grievance-filing-across-india
+[^10]: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2206518
+[^11]: https://lotusarise.com/om-work-study-pert-cpm-mis-public-administration-optional
+[^12]: https://www.facebook.com/DARPGIndia/posts/strengthening-digital-governance-through-wider-access-to-online-public-servicest/1453982620191480
+[^13]: https://www.impriindia.com/insights/policy-update/nationalegovrnceservicedelvrynesda2019
+[^14]: https://x.com/DIPR_Ladakh/status/2127666769926226062
+[^15]: https://www.business-standard.com/finance/insurance/insurers-resolve-over-100-000-grievances-worth-5-388-crore-says-irdai-126120401228_1.html
